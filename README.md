@@ -118,7 +118,7 @@ This repository tracks the end-to-end billing, metering, and invoicing tech stac
 
 
 
-> The global subscription billing and invoicing software market exceeds **$16 billion** annually and is undergoing a major architectural shift driven by **AI usage-based pricing** and **mandatory global e-invoicing regulations** (such as EU ViDA, Peppol, and real-time tax clearance). While **Stripe Billing**, **Chargebee**, **Zuora**, and **Maxio** dominate SaaS and enterprise quote-to-revenue workflows, **Zoho Invoice**, **Wave**, **QuickBooks**, and **FreshBooks** anchor SMB invoicing—and open-source engines like **Lago**, **OpenMeter**, **Kill Bill**, and **Invoice Ninja** have surged in adoption among engineering-led teams avoiding percentage-of-revenue fees.
+> The global subscription billing and invoicing software market exceeds **$16 billion** annually and is **moderately fragmented** rather than winner-take-all. Different leaders anchor distinct segments: **Stripe Billing**, **Chargebee**, and **Zuora** lead SaaS and enterprise quote-to-revenue workflows, **Intuit QuickBooks**, **Zoho Invoice**, **FreshBooks**, and **Wave** dominate SMB invoicing, and open-source engines like **Lago**, **Invoice Ninja**, **Kill Bill**, and **OpenMeter** are rapidly gaining adoption among engineering-led teams avoiding percentage-of-revenue fees.
 
 
 
@@ -153,3 +153,45 @@ Below is a detailed comparison of commercial SaaS platforms for subscription bil
 | **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($160M+ raised, unicorn) | 🧾 Invoicing-first cloud accounting platform tailored for freelancers, agencies, and service businesses with time-to-invoice conversion, retainers, and auto-billing. | One-time, recurring invoices, retainers, time/expense billing, late fees | **$23/month** (Lite, 5 billable clients); **$43/month** (Plus, 50 clients); **$70/month** (Premium) | **30-day free trial** (no credit card required) with unlimited invoice creation |
 
 | **[Wave (Wave Financial)](https://waveapps.com)** | **~$400M+ Acquisition** (Acquired by H&R Block for $405M) | 🌊 Popular small-business invoicing and accounting software offering unlimited invoice creation, recurring billing, and online payment acceptance with zero base fee. | One-time & recurring invoices, auto-pay credit card & bank ACH payments | **$0/month** (Starter plan); **$19/month** ($170/yr Pro plan adds auto-import & unlimited receipt scans) | **Permanent Free Tier** (Unlimited estimates, invoices, and bookkeeping on Starter) |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Focus & Capabilities | Tech Stack / License |
+|:---|:---|:---|:---|
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Full-featured open-source ERP with accounts receivable, recurring invoicing, multi-currency billing, and tax compliance. | Python / JS · GPL-3.0 |
+| **[Lago](https://github.com/getlago/lago)** | [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) | Open-source metering and usage-based billing API built for high-volume event ingestion, hybrid subscriptions, and real-time invoicing. | Go / Ruby / React · AGPL-3.0 |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | Self-hosted invoicing, quotes, time-tracking, and recurring billing suite for freelancers and SMBs with 40+ payment gateways. | PHP (Laravel) / Flutter · Elastic-2.0 |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | Free, open-source online accounting and invoicing software for small businesses with client portals and recurring bills. | PHP (Laravel) / Vue · GPL-3.0 |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | Open-source web and mobile invoicing app for freelancers and small businesses to track expenses, payments, and professional invoices. | PHP (Laravel) / Vue · AGPL-3.0 |
+| **[Flexprice](https://github.com/flexprice/flexprice)** | [![GitHub stars](https://img.shields.io/github/stars/flexprice/flexprice?style=social&color=white)](https://github.com/flexprice/flexprice/stargazers) | Developer-first open-source usage-based billing and metering platform designed for AI and SaaS pricing models. | Go / TypeScript · Apache-2.0 |
+| **[Kill Bill](https://github.com/killbill/killbill)** | [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) | Enterprise-grade open-source subscription billing and payment orchestration platform with plugin architecture and catalog management. | Java · Apache-2.0 |
+| **[Kimai](https://github.com/kimai/kimai)** | [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | Open-source time-tracking and invoice generation tool supporting multi-user teams, custom rates, and exportable PDF/DOCX/XLSX invoices. | PHP (Symfony) · MIT |
+| **[OpenMeter](https://github.com/openmeterio/openmeter)** | [![GitHub stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers) | Cloud-native, real-time usage metering and billing engine built on ClickHouse and Kafka for AI tokens, API calls, and cloud compute. | Go / ClickHouse · Apache-2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Billing-Invoicing&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Billing-Invoicing&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory of billing, invoicing, and usage-metering software helpful, please consider giving the repository a ⭐ **Star** on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new SaaS billing platforms, open-source invoicing repositories, or e-invoicing standards.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are compiled from public sources and are subject to change. Always verify current pricing and licensing directly with each vendor or repository.
