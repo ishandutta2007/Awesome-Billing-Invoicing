@@ -1,28 +1,16 @@
+![Awesome Billing & Invoicing](assets/banner.svg)
+
 # Awesome-Billing-Invoicing
 
 ## Top Billing & Invoicing Software Ecosystem
 
-
-
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -176,13 +164,17 @@ Below is a detailed comparison of commercial SaaS platforms for subscription bil
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Billing-Invoicing&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Billing-Invoicing&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Billing-Invoicing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Billing-Invoicing&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory of billing, invoicing, and usage-metering software helpful, please consider giving the repository a ⭐ **Star** on GitHub!
+Thank you for exploring **Awesome Billing & Invoicing**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository on GitHub
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
 
 ---
 
